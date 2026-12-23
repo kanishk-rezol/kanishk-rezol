@@ -11,16 +11,92 @@
     <img src="https://komarev.com/ghpvc/?username=kanishk-rezol&amp;label=Views&amp;color=7aa2f7&amp;style=flat-square" alt="Profile Views" />
   </p>
 
+  <p>
+    <a href="#about-me"><strong>About</strong></a> &nbsp;·&nbsp;
+    <a href="#tech-stack"><strong>Tech Stack</strong></a> &nbsp;·&nbsp;
+    <a href="#featured-projects"><strong>Projects</strong></a> &nbsp;·&nbsp;
+    <a href="#github-analytics"><strong>Analytics</strong></a>
+  </p>
+
 </div>
 
 ## About Me
 
-I'm **Kanishk P**, a Backend &amp; AI Engineer building distributed services, real-time media systems, and production LLM workflows.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=3000&amp;pause=1000&amp;color=7DCFFF&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Backend+%26+AI+Engineer;Distributed+Microservices+%26+Go+Systems;Real-Time+Streaming+%26+LiveKit;RAG+%26+Agentic+LLM+Workflows" alt="Typing animation: Backend &amp; AI Engineer" />
+</p>
 
-- **Currently:** Backend engineering at **Stitch** (Fintech) &amp; application development at **HAWC**
-- **Focus:** Distributed microservices, real-time streaming, and agentic RAG pipelines
-- **Education:** B.E. Computer Science — Kongu Engineering College
-- **Highlights:** 🏆 Best Project Award (IoT Accessibility System) · 📄 Published AI Researcher
+<details open>
+<summary><strong>⚡ <code>whoami</code> — Profile Card</strong></summary>
+
+```go
+package main
+
+type Engineer struct {
+	Name      string
+	Role      string
+	Current   []string
+	Focus     []string
+	Education string
+	Awards    []string
+	Motto     string
+}
+
+var Kanishk = Engineer{
+	Name: "Kanishk P",
+	Role: "Backend & AI Engineer",
+	Current: []string{
+		"Stitch (Fintech)",
+		"HAWC (Application Development)",
+	},
+	Focus: []string{
+		"Distributed microservices",
+		"Real-time media streaming",
+		"Intelligent LLM workflows (RAG, agentic pipelines)",
+	},
+	Education: "B.E. Computer Science — Kongu Engineering College",
+	Awards: []string{
+		"Best Project Award — IoT Accessibility System",
+		"Published AI Researcher",
+	},
+	Motto: "Build it robust, build it scalable, ship it clean.",
+}
+```
+
+</details>
+
+<details>
+<summary><strong>🏗️ What I Build</strong></summary>
+
+* **Distributed Backend &amp; Microservices:** Services built with Go (Kratos), Python (FastAPI), and Node.js, paired with NATS, PostgreSQL, and ClickHouse.
+* **Real-Time Media &amp; Streaming:** Low-latency communication workflows powered by WebSockets and LiveKit.
+* **Intelligent LLM &amp; AI Workflows:** RAG pipelines, local model tooling (Ollama), and agentic orchestration alongside PyTorch, BERT, and RoBERTa.
+
+</details>
+
+<details>
+<summary><strong>🏆 Experience, Education &amp; Highlights</strong></summary>
+
+| Category | Details |
+| :--- | :--- |
+| **Current** | Backend engineering at **Stitch** (Fintech) &amp; application development at **HAWC** |
+| **Education** | B.E. Computer Science — Kongu Engineering College |
+| **Award** | 🏆 Best Project Award — IoT Accessibility System |
+| **Research** | 📄 Published AI Researcher |
+
+</details>
+
+<details>
+<summary><strong>📡 Philosophy &amp; Quick Connect</strong></summary>
+
+> *"Debugging feels a lot like a sword duel — brute force misses, patience reads the pattern, and one clean strike settles it."*
+
+* **Portfolio:** [kanishkpalanisamy.vercel.app](https://kanishkpalanisamy.vercel.app)
+* **LinkedIn:** [linkedin.com/in/kanishk-p-185256287](https://linkedin.com/in/kanishk-p-185256287)
+* **Email:** [kanishkpalanisamy002@gmail.com](mailto:kanishkpalanisamy002@gmail.com)
+* **GitHub:** [All repositories →](https://github.com/kanishk-rezol?tab=repositories)
+
+</details>
 
 ## Tech Stack
 
