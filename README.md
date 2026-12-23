@@ -1,8 +1,8 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a,50:1a1b27,100:24283b&amp;height=200&amp;section=header&amp;text=KANISHK%20P&amp;fontSize=46&amp;fontColor=c0caf5&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Backend%20%26%20AI%20Engineer&amp;descAlignY=58&amp;descSize=18" width="100%" alt="Kanishk P — Backend &amp; AI Engineer" />
+  <img src="./banner.gif" width="100%" alt="Kanishk P — Backend &amp; AI Engineer" />
 
-  <p><em>"Build it robust, build it scalable, ship it clean."</em></p>
+  <br />
 
   <p>
     <a href="https://linkedin.com/in/kanishk-p-185256287"><img src="https://img.shields.io/badge/LinkedIn-24283b?style=flat-square&amp;logo=linkedin&amp;logoColor=7aa2f7" alt="LinkedIn" /></a>
