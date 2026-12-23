@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="412" viewBox="0 0 900 412">
+  <defs>
+    <linearGradient id="topGlowBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14" />
+      <stop offset="48%" stop-color="#0b0f19" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="topGlowIndigo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.15" />
+      <stop offset="48%" stop-color="#0b0f19" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="topGlowTeal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.13" />
+      <stop offset="48%" stop-color="#0b0f19" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="topGlowPurple" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.14" />
+      <stop offset="48%" stop-color="#0b0f19" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="topGlowAmber" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.13" />
+      <stop offset="48%" stop-color="#0b0f19" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="1" y="1" width="442" height="128" rx="14" fill="#0b0f19" stroke="#1e293b" stroke-width="1.2" />
+  <rect x="1" y="1" width="442" height="128" rx="14" fill="url(#topGlowBlue)" />
+  <text x="22" y="27" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1">VOICE AI  ·  REAL-TIME</text>
+  <text x="22" y="51" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Multilingual Real Estate Voice Consultant</text>
+  <text x="22" y="74" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12">Real-time voice assistant with ASR, VAD/barge-in, state</text>
+  <text x="22" y="91" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12">management &amp; prompt-injection defense using Ollama.</text>
+  <text x="22" y="114" fill="#7aa2f7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">React  ·  FastAPI  ·  WebSockets  ·  Ollama</text>
+
+  
+  <rect x="457" y="1" width="442" height="128" rx="14" fill="#0b0f19" stroke="#1e293b" stroke-width="1.2" />
+  <rect x="457" y="1" width="442" height="128" rx="14" fill="url(#topGlowIndigo)" />
+  <text x="478" y="27" fill="#818cf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1">AI WORKSPACE  ·  GITHUB REPO</text>
+  <text x="478" y="51" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Auto Job Resume Platform</text>
+  <text x="478" y="74" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12">Auditable job workspace with provider agents, ATS PDF/DOCX</text>
+  <text x="478" y="91" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12">generation, Ollama/OpenRouter modes &amp; MCP integrations.</text>
+  <text x="478" y="114" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">FastAPI  ·  PostgreSQL  ·  React  ·  MCP</text>
+
+  
+  <rect x="1" y="142" width="442" height="128" rx="14" fill="#0b0f19" stroke="#1e293b" stroke-width="1.2" />
+  <rect x="1" y="142" width="442" height="128" rx="14" fill="url(#topGlowTeal)" />
+  <text x="22" y="168" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1">EDTECH  ·  EMBEDDINGS</text>
+  <text x="22" y="192" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">AI-Powered Course Enrollment Platform</text>
+  <text x="22" y="215" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12">Course-enrollment APIs paired with an AI study assistant</text>
+  <text x="22" y="232" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12">that chunks PDFs, embeds chapters &amp; retrieves answers.</text>
+  <text x="22" y="255" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Python  ·  JavaScript  ·  Embeddings</text>
+
+  
+  <rect x="457" y="142" width="442" height="128" rx="14" fill="#0b0f19" stroke="#1e293b" stroke-width="1.2" />
+  <rect x="457" y="142" width="442" height="128" rx="14" fill="url(#topGlowBlue)" />
+  <text x="478" y="168" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1">LOCAL LLM  ·  GITHUB REPO</text>
+  <text x="478" y="192" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">PDF RAG Chatbot</text>
+  <text x="478" y="215" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12">End-to-end RAG chatbot ingesting PDFs into vector storage</text>
+  <text x="478" y="232" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12">for grounded, multi-turn Q&amp;A through a web interface.</text>
+  <text x="478" y="255" fill="#7dcfff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">FastAPI  ·  Ollama  ·  Vector Retrieval</text>
+
+  
+  <rect x="1" y="283" width="442" height="128" rx="14" fill="#0b0f19" stroke="#1e293b" stroke-width="1.2" />
+  <rect x="1" y="283" width="442" height="128" rx="14" fill="url(#topGlowPurple)" />
+  <text x="22" y="309" fill="#c084fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1">NLP RESEARCH  ·  TRANSFORMERS</text>
+  <text x="22" y="333" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Abusive &amp; Offensive Text Classification</text>
+  <text x="22" y="356" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12">Shared transformer model evaluated across dual moderation</text>
+  <text x="22" y="373" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12">categories with strategies to reduce catastrophic forgetting.</text>
+  <text x="22" y="396" fill="#d8b4fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Python  ·  BERT  ·  RoBERTa  ·  ALBERT  ·  DistilBERT</text>
+
+  
+  <rect x="457" y="283" width="442" height="128" rx="14" fill="#0b0f19" stroke="#1e293b" stroke-width="1.2" />
+  <rect x="457" y="283" width="442" height="128" rx="14" fill="url(#topGlowAmber)" />
+  <text x="478" y="309" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.1">COMPUTER VISION  ·  PUBLISHED PAPER</text>
+  <text x="478" y="333" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Smart Vision Assistive Stick</text>
+  <text x="478" y="356" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12">IoT assistive navigation device combining YOLO detection,</text>
+  <text x="478" y="373" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12">ultrasonic sensing &amp; cellular alerts; Best Project Award.</text>
+  <text x="478" y="396" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">YOLO  ·  IoT  ·  Ultrasonic  ·  Research</text>
+</svg>

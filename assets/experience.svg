@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="456" viewBox="0 0 900 456">
+  <defs>
+    <linearGradient id="stitchBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.10" />
+      <stop offset="45%" stop-color="#0b0f19" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="hawcBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.10" />
+      <stop offset="45%" stop-color="#0b0f19" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="wovvBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.10" />
+      <stop offset="45%" stop-color="#0b0f19" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="1" y="1" width="898" height="140" rx="14" fill="#0b0f19" stroke="#1e293b" stroke-width="1.2" />
+  <rect x="1" y="1" width="898" height="140" rx="14" fill="url(#stitchBg)" />
+  <rect x="1" y="20" width="3.5" height="100" rx="2" fill="#38bdf8" />
+
+  <text x="24" y="32" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif">
+    <tspan fill="#f8fafc" font-size="15.5" font-weight="700">Backend &amp; AI Engineer</tspan>
+    <tspan fill="#38bdf8" font-size="14" font-weight="600">  ·  Stitch (Fintech)</tspan>
+  </text>
+  <text x="876" y="32" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" text-anchor="end">Dec 2025 – Present</text>
+
+  <g fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5">
+    <text x="24" y="58">• Built &amp; deployed LLM-powered chat and voice agents handling real-time conversational workflows.</text>
+    <text x="24" y="78">• Engineered Go (Kratos) microservices for loans, ledgers, cards, transactions, and payments.</text>
+    <text x="24" y="98">• Led Python/FastAPI financial migrations on GCP with Nginx, PostgreSQL, ClickHouse &amp; Metabase.</text>
+  </g>
+  <text x="24" y="124" fill="#7aa2f7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Go · Kratos · Python · FastAPI · PostgreSQL · ClickHouse · Metabase · GCP · LLMs</text>
+
+  
+  <rect x="1" y="153" width="898" height="134" rx="14" fill="#0b0f19" stroke="#1e293b" stroke-width="1.2" />
+  <rect x="1" y="153" width="898" height="134" rx="14" fill="url(#hawcBg)" />
+  <rect x="1" y="172" width="3.5" height="96" rx="2" fill="#818cf8" />
+
+  <text x="24" y="184" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif">
+    <tspan fill="#f8fafc" font-size="15.5" font-weight="700">Application Developer &amp; Cloud Engineer</tspan>
+    <tspan fill="#a5b4fc" font-size="14" font-weight="600">  ·  HAWC</tspan>
+  </text>
+  <text x="876" y="184" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" text-anchor="end">Jul 2025 – Dec 2025</text>
+
+  <g fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5">
+    <text x="24" y="210">• Built FastAPI &amp; Node.js LMS microservices with React/Native, Redis, WebSockets &amp; AI test generation.</text>
+    <text x="24" y="230">• Engineered LiveKit/WebRTC conferencing with one-click simulcasting to LMS, YouTube, and Twitch.</text>
+    <text x="24" y="250">• Shipped Dockerized Redis live-recording service on AWS EC2/S3 with Nginx and Jenkins CI/CD.</text>
+  </g>
+  <text x="24" y="274" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">FastAPI · Node.js · React / Native · LiveKit · WebRTC · Redis · Docker · AWS · Jenkins</text>
+
+  
+  <rect x="1" y="299" width="898" height="68" rx="14" fill="#0b0f19" stroke="#1e293b" stroke-width="1.2" />
+  <rect x="1" y="299" width="898" height="68" rx="14" fill="url(#wovvBg)" />
+  <rect x="1" y="314" width="3.5" height="38" rx="2" fill="#34d399" />
+
+  <text x="24" y="326" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif">
+    <tspan fill="#f8fafc" font-size="15" font-weight="700">Data Science Intern</tspan>
+    <tspan fill="#6ee7b7" font-size="14" font-weight="600">  ·  WovvTech</tspan>
+  </text>
+  <text x="876" y="326" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" text-anchor="end">Jun 2025 – Nov 2025</text>
+  <text x="24" y="350" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5">• Developed Python scraping and automation pipelines to collect, clean, and store external datasets.</text>
+
+  
+  <rect x="1" y="379" width="442" height="76" rx="14" fill="#0b0f19" stroke="#1e293b" stroke-width="1.2" />
+  <text x="22" y="401" fill="#7dcfff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">EDUCATION</text>
+  <text x="22" y="422" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5"><tspan font-weight="600">B.E. Computer Science</tspan><tspan fill="#94a3b8"> — Kongu Engineering College (2022–25)</tspan></text>
+  <text x="22" y="441" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5"><tspan font-weight="600">Diploma, CS</tspan><tspan fill="#94a3b8"> — PSG Polytechnic College (2019–22)</tspan></text>
+
+  <rect x="457" y="379" width="442" height="76" rx="14" fill="#0b0f19" stroke="#1e293b" stroke-width="1.2" />
+  <text x="478" y="401" fill="#c084fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">RECOGNITION</text>
+  <text x="478" y="422" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5"><tspan font-weight="600">Best Project Award</tspan><tspan fill="#94a3b8"> — IoT Accessibility System</tspan></text>
+  <text x="478" y="441" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="12.5"><tspan font-weight="600">Published AI Researcher</tspan><tspan fill="#94a3b8"> — Smart Vision Assistive Stick</tspan></text>
+</svg>
